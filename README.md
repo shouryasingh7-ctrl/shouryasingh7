@@ -14,7 +14,7 @@
 ## Who I Am
 
 ```ts
-const shourya = {
+const shourya = {Shourya Singh
   title: "BTech CSE (Data Science) Student, Full Stack Developer",
   stack: ["C", "Python", "Java"],
   launchedProjects: [],
